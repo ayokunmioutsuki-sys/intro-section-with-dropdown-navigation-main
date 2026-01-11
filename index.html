@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Intro Section</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body class="font-sans">
+    <nav class="flex items-center justify-between p-6">
+      <img src="images/logo.svg" />
+
+      <ul class="hidden md:flex gap-6">
+        <li>Features</li>
+        <li>Company</li>
+        <li>Careers</li>
+        <li>About</li>
+      </ul>
+
+      <div class="hidden md:flex gap-4">
+        <button>Login</button>
+        <button class="border px-4 py-2 rounded">Register</button>
+      </div>
+    </nav>
+
+    <section class="grid md:grid-cols-2 items-center px-8 py-20">
+      <div>
+        <h1 class="text-5xl font-bold mb-6">Make remote work</h1>
+        <p class="mb-6">Get your team in sync, no matter your location.</p>
+        <button class="bg-black text-white px-6 py-3 rounded">
+          Learn more
+        </button>
+      </div>
+
+      <img src="images/image-hero-desktop.png" class="hidden md:block" />
+    </section>
+  </body>
+</html>
